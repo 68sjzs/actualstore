@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="shortcut icon" href="https://imgs.search.brave.com/sD-be20PBcqashdf5js1IyGgL1OwVac39fgT1fwMGgw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/dmVjdG9yc3RvY2su/Y29tL2kvNTAwcC8x/OC81OS9ncnVuZ2Ut/Z290aGljLWNyb3Nz/LXN5bWJvbC12ZWN0/b3ItNTA1NzE4NTku/anBn" type="image/x-icon">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>punkhazrd</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="sample.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</head>
+<!-- navbar -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">HAZARDZZ</a>
+    <hr>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            category
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">mens</a></li>
+            <li><a class="dropdown-item" href="#">womens</a></li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+            
+          </ul>
+        </li>
+       
+      </ul>
+      <form class="d-flex" role="search" id="productSearchForm">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" id="productSearch" />
+        
+      </form>
+      <a class="btn cart-toggle ms-lg-3 mt-3 mt-lg-0" href="./sample cart.html">
+        CART <span class="cart-count" id="cartCount">0</span>
+      </a>
+    </div>
+  </div>
+</nav>
+<hr>
+<!-- pixel art -->
+<img style="margin-left: 100px;" src="img.jpg" alt="">
+<!-- slide -->
+<div id="mainCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+      aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://i.pinimg.com/1200x/8e/b8/5b/8eb85baa5347a4572d3e2c7a6e974a1b.jpg" class="d-block w-100"
+        alt="Slide 1">
+    </div>
+    <div class="carousel-item">
+      <img src="https://i.pinimg.com/736x/14/13/1d/14131d805bf3f4abac1a064b7ec74fe9.jpg" class="d-block w-100"
+        alt="Slide 2">
+    </div>
+    <div class="carousel-item">
+      <img src="https://i.pinimg.com/736x/9a/25/90/9a2590ca34400446bcfd51b47495cc91.jpg" class="d-block w-100"
+        alt="Slide 3">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+  <hr>
+</div>
+<!-- pants shirt accessories -->
+<div class="img">
+<img src="cht.jpg" alt="Streetwear collection preview">
+<a class="shirt-image-link" href="./shirt.html" aria-label="View all shirts">
+  <span>Shop Shirts</span>
+</a>
+<a class="pants-image-link" href="./pants.html" aria-label="View all pants">
+  <span>Shop Pants</span>
+</a>
+<a class="accessories-image-link" href="./accessories.html" aria-label="View all accessories">
+  <span>Shop accessories</span>
+</a>
+</div>
+<!-- red strip -->
+<section class="motivation-strip" aria-label="Training slogans">
+  <div class="motivation-track">
+    <span>TAKE THE FIRST STEP</span>
+    <span>PERFORMANCE</span>
+    <span>STRENGTH</span>
+    <span>HAZARDZZ</span>
+    <span>NO EXCUSES</span>
+    <span>PUSH LIMITS</span>
+  </div>
+</section>
+<hr>
+<!-- products -->
+<div class="products">
+  <h1>FRESH TEE'S</h1>
+  <hr>
+  <div class="row mt-5">
+    <div class="col-lg-3 col-md-6 col-sm-12 mb-3">
+      <a href="./products.html?product=Flambe%20Shirt" class="product-card-link">
+        <div class="card" style="width: 100%;">
+          <img src="https://i.pinimg.com/1200x/5a/20/91/5a20914b99e42f80a6efda4681803f5b.jpg" class="card-img-top"
+            alt="...">
+          <div class="card-body">
+            <h5 class="card-title">flambe shirt</h5>
+            <div class="mt-2">
+             
+            </div>
+            <p class="card-text price">Rs. 799</p>
+            <div class="d-flex justify-content-evenly mt-3">
+              <button class="btn btn-info add-to-cart" data-name="Flambe Shirt" data-price="799" onclick="event.preventDefault();">ADD TO CART</button>
+              <button class="btn btn-warning buy-now" data-name="Flambe Shirt" data-price="799" onclick="event.preventDefault();">BUY NOW</button>
+            </div>
+          </div>
+        </div>
+      </a>
+      
+    </div>
+   <div class="col-lg-3 col-md-6 col-sm-12 mb-3">
+      <a href="./products.html?product=Midnight%20Raven%20Shirt" class="product-card-link">
+        <div class="card" style="width: 100%;">
+          <img src="https://i.pinimg.com/1200x/3c/bd/34/3cbd34ae1ceb80c6f7fe74362f53cf63.jpg" class="card-img-top"
+            alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Midnight Raven Shirt</h5>
+            <div class="mt-2">
+             
+            </div>
+            <p class="card-text price">Rs. 899</p>
+            <div class="d-flex justify-content-evenly mt-3">
+              <button class="btn btn-info add-to-cart" data-name="Midnight Raven Shirt" data-price="899" onclick="event.preventDefault();">ADD TO CART</button>
+              <button class="btn btn-warning buy-now" data-name="Midnight Raven Shirt" data-price="899" onclick="event.preventDefault();">BUY NOW</button>
+            </div>
+          </div>
+        </div>
+      </a>
+    </div> 
+    <div class="col-lg-3 col-md-6 col-sm-12 mb-3">
+      <a href="./products.html?product=Crimson%20Eclipse%20Top" class="product-card-link">
+        <div class="card" style="width: 100%;">
+          <img src="https://i.pinimg.com/1200x/4d/2a/0f/4d2a0f344a8d3ec6dcb9da73c3079685.jpg" class="card-img-top"
+            alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Crimson Eclipse Top</h5>
+            <div class="mt-2">
+            
+            </div>
+            <p class="card-text price">Rs. 749</p>
+            <div class="d-flex justify-content-evenly mt-3">
+              <button class="btn btn-info add-to-cart" data-name="Crimson Eclipse Top" data-price="749" onclick="event.preventDefault();">ADD TO CART</button>
+              <button class="btn btn-warning buy-now" data-name="Crimson Eclipse Top" data-price="749" onclick="event.preventDefault();">BUY NOW</button>
+            </div>
+          </div>
+        </div>
+      </a>
+      </div>
+      <div class="col-lg-3 col-md-6 col-sm-12 mb-3">
+      <a href="./products.html?product=Shadow%20Web%20Shirt" class="product-card-link">
+        <div class="card" style="width: 100%;">
+          <img src="https://i.pinimg.com/1200x/73/c9/6e/73c96e744d759cdb1ef5fc545a74ec27.jpg" class="card-img-top"
+            alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Midnight Raven Shirt </h5>
+            <div class="mt-2">
+              <label class="form-label mb-1">Size</label>
+             
+            </div>
+            <p class="card-text price">Rs. 949</p>
+            <div class="d-flex justify-content-evenly mt-3">
+              <button class="btn btn-info add-to-cart" data-name="Shadow Web Shirt" data-price="949" onclick="event.preventDefault();">ADD TO CART</button>
+              <button class="btn btn-warning buy-now" data-name="Shadow Web Shirt" data-price="949" onclick="event.preventDefault();">BUY NOW</button>
+            </div>
+          </div>
+        </div>
+      </a>
+    </div>
+    <hr>
+    <section class="benefits">
+    <div class="overlay"></div>
+
+    <div class="benefit-container">
+
+        <div class="benefit-box">
+            <div class="icon"><img src="https://www.punkstore.in/cdn/shop/files/download_2.jpg?v=1775133208&width=1200" alt="" style="height: 150px; margin-left: 150px;margin-bottom: 50px;"></div>
+            <h3 >CASH ON DELIVERY<br>ON <BR>EVERY ORDER</BR></h3>
+        </div>
+
+        <div class="benefit-box">
+            <div class="icon"> <img src="world.jpg" alt="" height="150px" style="margin-left: 170px; margin-bottom: 90px;" > </IMg></div>
+            <h3>WHOLE WORLD <br>DELIVERY</h3>
+        </div>
+
+        <div class="benefit-box">
+            <div class="icon"></div>
+            <h3>Free alteration for all<br>purchased garments</h3>
+        </div>
+
+    </div>
+</section>
+    
+    <div class="pants">
+      <h1>PANTS</h1>
+    </div>
+    <hr>
+     <div class="col-lg-3 col-md-6 col-sm-12 mb-3">
+      <a href="./products.html?product=Dark%20Rose%20Lace%20Pants" class="product-card-link">
+        <div class="card" style="width: 100%;">
+          <img src="https://i.pinimg.com/736x/c6/70/a2/c670a251ee4d56359ef1ad7ca2ba47f6.jpg" class="card-img-top"
+            alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Dark Rose Lace Pants</h5>
+            <div class="mt-2">
+             
+            </div>
+            <p class="card-text price">Rs. 1299</p>
+            <div class="d-flex justify-content-evenly mt-3">
+              <button class="btn btn-info add-to-cart" data-name="Dark Rose Lace Pants" data-price="1299" onclick="event.preventDefault();">ADD TO CART</button>
+              <button class="btn btn-warning buy-now" data-name="Dark Rose Lace Pants" data-price="1299" onclick="event.preventDefault();">BUY NOW</button>
+            </div>
+          </div>
+        </div>
+      </a>
+    </div>
+    <div class="col-lg-3 col-md-6 col-sm-12 mb-3">
+      <a href="./products.html?product=Witching%20Hour%20Wide-Leg" class="product-card-link">
+        <div class="card" style="width: 100%;">
+          <img src="https://i.pinimg.com/1200x/4f/a4/77/4fa477171a58faed5a6e9b01508b0529.jpg" class="card-img-top"
+            alt="..." height="480px">
+          <div class="card-body">
+            <h5 class="card-title">Witching Hour Wide-Leg </h5>
+            <div class="mt-2">
+             
+            </div>
+            <p class="card-text price">Rs. 1399</p>
+            <div class="d-flex justify-content-evenly mt-3">
+              <button class="btn btn-info add-to-cart" data-name="Witching Hour Wide-Leg" data-price="1399" onclick="event.preventDefault();">ADD TO CART</button>
+              <button class="btn btn-warning buy-now" data-name="Witching Hour Wide-Leg" data-price="1399" onclick="event.preventDefault();">BUY NOW</button>
+            </div>
+          </div>
+        </div>
+      </a>
+      </div>
+      <div class="col-lg-3 col-md-6 col-sm-12 mb-3">
+      <a href="./products.html?product=Nightfall%20Cargo%20Pants" class="product-card-link">
+        <div class="card" style="width: 100%;">
+          <img src="https://i.pinimg.com/736x/d3/b5/e4/d3b5e4ac7bffbb28ccfc5193fabdf018.jpg" class="card-img-top"
+            alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Nightfall Cargo Pants</h5>
+            <div class="mt-2">
+              
+            </div>
+            <p class="card-text price">Rs. 1199</p>
+            <div class="d-flex justify-content-evenly mt-3">
+              <button class="btn btn-info add-to-cart" data-name="Nightfall Cargo Pants" data-price="1199" onclick="event.preventDefault();">ADD TO CART</button>
+              <button class="btn btn-warning buy-now" data-name="Nightfall Cargo Pants" data-price="1199" onclick="event.preventDefault();">BUY NOW</button>
+            </div>
+          </div>
+        </div>
+      </a>
+      </div>
+       <div class="col-lg-3 col-md-6 col-sm-12 mb-3">
+      <a href="./products.html?product=Wraith%20Buckle%20Pants" class="product-card-link">
+        <div class="card" style="width: 100%;">
+          <img src="https://i.pinimg.com/736x/0f/0b/09/0f0b09271e259635b6e4a2c7970ded6b.jpg" class="card-img-top"
+            alt="..." height="480px">
+          <div class="card-body">
+            <h5 class="card-title">Wraith Buckle Pants</h5>
+            <div class="mt-2">
+
+            </div>
+            <p class="card-text price">Rs. 1499</p>
+            <div class="d-flex justify-content-evenly mt-3">
+              <button class="btn btn-info add-to-cart" data-name="Wraith Buckle Pants" data-price="1499" onclick="event.preventDefault();">ADD TO CART</button>
+              <button class="btn btn-warning buy-now" data-name="Wraith Buckle Pants" data-price="1499" onclick="event.preventDefault();">BUY NOW</button>
+            </div>
+          </div>
+        </div>
+      </a>
+    </div>
+    <hr>
+  </div>
+</div>
+<!-- search bar -->
+<script>
+  const searchForm = document.getElementById("productSearchForm");
+  const searchInput = document.getElementById("productSearch");
+  const carousel = document.getElementById("mainCarousel");
+  const productGrid = document.querySelector(".products .row");
+  const productCards = document.querySelectorAll(".products .row > [class*='col-']");
+  const pantsHeading = document.querySelector(".pants");
+  const cartCount = document.getElementById("cartCount");
+
+  let cart = JSON.parse(localStorage.getItem("hazardzzCart")) || [];
+
+  let sectionName = "shirts";
+
+  productGrid.querySelectorAll(":scope > *").forEach((item) => {
+    if (item.classList.contains("pants")) {
+      sectionName = "pants trousers jeans";
+      return;
+    }
+
+    const title = item.querySelector(".card-title");
+
+    if (title) {
+      item.dataset.searchText = `${title.textContent} ${sectionName}`.toLowerCase();
+    }
+  });
+
+  function searchProducts() {
+    const searchText = searchInput.value.trim().toLowerCase();
+    let pantsVisible = false;
+
+    productCards.forEach((card) => {
+      const matchesSearch = !searchText || card.dataset.searchText.includes(searchText);
+      card.style.display = matchesSearch ? "" : "none";
+
+      if (matchesSearch && card.dataset.searchText.includes("pants")) {
+        pantsVisible = true;
+      }
+    });
+
+    carousel.style.display = searchText ? "none" : "";
+    pantsHeading.style.display = !searchText || pantsVisible ? "" : "none";
+
+    if (searchText) {
+      document.querySelector(".products").scrollIntoView({ behavior: "smooth" });
+    }
+  }
+
+  searchInput.addEventListener("input", searchProducts);
+
+  searchForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    searchProducts();
+  });
+
+  function saveCart() {
+    localStorage.setItem("hazardzzCart", JSON.stringify(cart));
+  }
+
+  function getSelectedSize(button) {
+    const card = button.closest(".card");
+    const select = card ? card.querySelector(".product-size") : null;
+    return select ? select.value : "M";
+  }
+
+  function updateCartCount() {
+    const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+    cartCount.textContent = totalItems;
+    saveCart();
+  }
+
+  function addToCart(name, price, size) {
+    const existingItem = cart.find((item) => item.name === name && item.size === size);
+
+    if (existingItem) {
+      existingItem.quantity += 1;
+    } else {
+      cart.push({ name, price, size, quantity: 1 });
+    }
+
+    updateCartCount();
+  }
+
+  function setupProductNavigation() {
+    document.querySelectorAll(".card").forEach((card) => {
+      const title = card.querySelector(".card-title");
+      if (title && !card.dataset.product) {
+        card.dataset.product = title.textContent.trim();
+      }
+
+      card.addEventListener("click", (event) => {
+        if (event.target.closest("button") || event.target.closest("select")) {
+          return;
+        }
+
+        const productName = card.dataset.product;
+        if (!productName) return;
+
+        window.location.href = `./products.html?product=${encodeURIComponent(productName)}`;
+      });
+    });
+  }
+
+  document.querySelectorAll(".add-to-cart").forEach((button) => {
+    button.addEventListener("click", () => {
+        addToCart(button.dataset.name, Number(button.dataset.price), getSelectedSize(button));
+        button.textContent = "ADDED";
+        setTimeout(() => {
+          button.textContent = "ADD TO CART";
+        }, 900);
+      });
+    });
+
+    document.querySelectorAll(".buy-now").forEach((button) => {
+      button.addEventListener("click", () => {
+        addToCart(button.dataset.name, Number(button.dataset.price), getSelectedSize(button));
+        window.location.href = "./sample cart.html";
+      });
+    });
+
+  setupProductNavigation();
+
+  updateCartCount();
+</script>
+
+<hr>
+<h1 style="text-align: center;text-transform: uppercase;color: azure;">ACCESSORIES</h1>
+ <div class="row mt-5">
+    <div class="col-lg-3 col-md-6 col-sm-12 mb-3">
+      <div class="card" style="width: 100%;">
+        <img src="https://i.pinimg.com/474x/28/b0/de/28b0de4019332a88f704edd714b31655.jpg" class="card-img-top"
+          alt="...">
+        <div class="card-body">
+          <h5 class="card-title">flambe shirt</h5>
+          <div class="mt-2">
+
+          </div>
+          <p class="card-text price">Rs. 799</p>
+          <div class="d-flex justify-content-evenly mt-3">
+            <button class="btn btn-info add-to-cart" data-name="Flambe Shirt" data-price="799"
+              onclick="event.preventDefault();">ADD TO CART</button>
+            <button class="btn btn-warning buy-now" data-name="Flambe Shirt" data-price="799"
+              onclick="event.preventDefault();">BUY NOW</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-3 col-md-6 col-sm-12 mb-3">
+      <div class="card" style="width: 100%;">
+        <img src="https://i.pinimg.com/736x/87/2e/54/872e544d857b5c00ff33468007645cb4.jpg" class="card-img-top"
+          alt="...">
+        <div class="card-body">
+          <h5 class="card-title">flambe shirt</h5>
+          <div class="mt-2">
+
+          </div>
+          <p class="card-text price">Rs. 799</p>
+          <div class="d-flex justify-content-evenly mt-3">
+            <button class="btn btn-info add-to-cart" data-name="Flambe Shirt" data-price="799"
+              onclick="event.preventDefault();">ADD TO CART</button>
+            <button class="btn btn-warning buy-now" data-name="Flambe Shirt" data-price="799"
+              onclick="event.preventDefault();">BUY NOW</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-3 col-md-6 col-sm-12 mb-3">
+      <div class="card" style="width: 100%;">
+        <img src="https://i.pinimg.com/736x/90/07/57/900757045cd45dcd73c73d7ee4a4830f.jpg" class="card-img-top"
+          alt="...">
+        <div class="card-body">
+          <h5 class="card-title">flambe shirt</h5>
+          <div class="mt-2">
+
+          </div>
+          <p class="card-text price">Rs. 799</p>
+          <div class="d-flex justify-content-evenly mt-3">
+            <button class="btn btn-info add-to-cart" data-name="Flambe Shirt" data-price="799"
+              onclick="event.preventDefault();">ADD TO CART</button>
+            <button class="btn btn-warning buy-now" data-name="Flambe Shirt" data-price="799"
+              onclick="event.preventDefault();">BUY NOW</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-3 col-md-6 col-sm-12 mb-3">
+      <div class="card" style="width: 100%;">
+        <img src="https://i.pinimg.com/736x/a5/1b/45/a51b45d49692a8a2a78768cf96946547.jpg" class="card-img-top"
+          alt="...">
+        <div class="card-body">
+          <h5 class="card-title">flambe shirt</h5>
+          <div class="mt-2">
+
+          </div>
+          <p class="card-text price">Rs. 799</p>
+          <div class="d-flex justify-content-evenly mt-3">
+            <button class="btn btn-info add-to-cart" data-name="Flambe Shirt" data-price="799"
+              onclick="event.preventDefault();">ADD TO CART</button>
+            <button class="btn btn-warning buy-now" data-name="Flambe Shirt" data-price="799"
+              onclick="event.preventDefault();">BUY NOW</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <hr>
+<div class="info" >
+ 
+  <h1>where style meets</h1>
+</div>
+<hr>
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-column">
+            <h3>NEED HELP</h3>
+            <ul>
+                <li><a style="color: aliceblue;" href="#">Contact Us</a></li>
+                <li><a style="color: aliceblue;" href="#">Track Order</a></li>
+                <li><a style="color: aliceblue;" href="#">Returns & Refunds</a></li>
+                <li><a style="color: aliceblue;" href="#">FAQs</a></li>
+                <li><a style="color: aliceblue;" href="#">My Account</a></li>
+            </ul>
+
+            <div class="footer-feature">
+                <span style="color: aliceblue;" class="icon">â‚¹</span>
+                <span style="color: aliceblue;">COD Available</span>
+            </div>
+
+            <div class="footer-feature">
+                <span style="color: aliceblue;" class="icon">â†»</span>
+                <span style="color: aliceblue;">30 Days Easy Returns & Exchanges</span>
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <h3>COMPANY</h3>
+            <ul>
+                <li><a style="color: aliceblue;" href="#">About Us</a></li>
+                <li><a style="color: aliceblue;" href="#">Investor Relation</a></li>
+                <li><a style="color: aliceblue;" href="#">Careers</a></li>
+                <li><a style="color: aliceblue;" href="#">Gift Vouchers</a></li>
+                <li><a style="color: aliceblue;" href="#">Community Initiatives</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>MORE INFO</h3>
+            <ul>
+                <li><a style="color: aliceblue;" href="#">T&C</a></li>
+                <li><a style="color: aliceblue;" href="#">Privacy Policy</a></li>
+                <li><a style="color: aliceblue;" href="#">Sitemap</a></li>
+                <li><a style="color: aliceblue;" href="#">Get Notified</a></li>
+                <li><a style="color: aliceblue;" href="#">Blogs</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>STORE NEAR ME</h3>
+            <ul>
+                <li><a style="color: aliceblue;" href="#">Mumbai</a></li>
+                <li><a style="color: aliceblue;" href="#">Pune</a></li>
+                <li><a style="color: aliceblue;" href="#">Bangalore</a></li>
+                <li><a style="color: aliceblue;" href="#">Ahmedabad</a></li>
+                <li><a style="color: aliceblue;" href="#" class="view-more">View More</a></li>
+            </ul>
+        </div>
+
+    </div>
+</footer>
+  </body>
+
+</html>
